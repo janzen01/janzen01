@@ -47,6 +47,8 @@ query, with strict validation and a ready-made paginated response.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/datagrip/datagrip-original.svg" height="40" alt="DataGrip" />
 </div>
 
+<sub>Also EF Core, TanStack Query, Zod, MSAL and Teams.js. Previously Java / Spring Boot and PHP (plain + Nette).</sub>
+
 ## ☁️ Microsoft platforms
 
 <div align="left">
@@ -58,8 +60,6 @@ query, with strict validation and a ready-made paginated response.
   <img src="https://img.shields.io/badge/Dynamics%20365-0B53CE?style=for-the-badge" height="28" alt="Dynamics 365" />
   <img src="https://img.shields.io/badge/WinUI%203-0078D4?style=for-the-badge" height="28" alt="WinUI 3" />
 </div>
-
-<sub>Also EF Core, TanStack Query, Zod, MSAL and Teams.js. Previously Java / Spring Boot and PHP (plain + Nette).</sub>
 
 ## 🔗 Elsewhere
 
