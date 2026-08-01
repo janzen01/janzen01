@@ -3,7 +3,7 @@
 - ⚡ &nbsp;I build **Power Platform solutions on Dataverse** — model-driven and canvas apps, Power Automate, Dynamics 365. Certified **3★ Power Platform Architect**.
 - 🧱 &nbsp;And the backends around them, in **.NET** and **TypeScript/JavaScript** — including the **database schemas** underneath, designed from scratch.
 - ☁️ &nbsp;At home across **Azure** and **Microsoft 365**: identity, integration, and the glue between them.
-- 🧩 &nbsp;Not a front-end developer, but enough **React**, **TanStack** and **Zod** to meet one in the middle — plus **MSAL** and **Teams.js** for wiring apps into the Microsoft world.
+- 🧩 &nbsp;Not a front-end developer, but enough **React** and its ecosystem to meet one in the middle — plus **MSAL** and **Teams.js** for wiring apps into the Microsoft world.
 - 🎓 &nbsp;**[Student Trainee Center](https://studentstc.cz/)** — student since 2018, leadership team member since 2019.
 
 ## 📦 Janzen.Pagination
