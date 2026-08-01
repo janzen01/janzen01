@@ -1,7 +1,8 @@
-<h2 align="left">Hi 👋! I'm Luboš, a backend developer from Prague, Czechia.</h2>
+<h2 align="left">Hi 👋! I'm Luboš, a Business Apps Developer from Prague, Czechia.</h2>
 
-- 🧱 &nbsp;I build backends in **.NET** and **TypeScript/JavaScript** — and design the **database schemas** underneath them from scratch.
-- ☁️ &nbsp;Most of my work lives on the **Microsoft cloud platform**: Azure and Entra ID, the Power Platform, Microsoft 365.
+- ⚡ &nbsp;I build **Power Platform solutions on Dataverse** — model-driven and canvas apps, Power Automate, Dynamics 365. Certified **3★ Power Platform Architect**.
+- 🧱 &nbsp;And the backends around them, in **.NET** and **TypeScript/JavaScript** — including the **database schemas** underneath, designed from scratch.
+- ☁️ &nbsp;At home across **Azure** and **Microsoft 365**: identity, integration, and the glue between them.
 - 🧩 &nbsp;Not a front-end developer, but enough **React**, **TanStack** and **Zod** to meet one in the middle — plus **MSAL** and **Teams.js** for wiring apps into the Microsoft world.
 - 🎓 &nbsp;**[Student Trainee Center](https://studentstc.cz/)** — student since 2018, leadership team member since 2019.
 
